@@ -25,7 +25,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://zonglin-tian.github.io/img/index/ssh.png">
 <meta property="article:published_time" content="2024-06-26T00:05:37.000Z">
-<meta property="article:modified_time" content="2026-10-17T06:45:02.031Z">
+<meta property="article:modified_time" content="2026-12-15T02:05:49.904Z">
 <meta property="article:author" content="Temm">
 <meta property="article:tag" content="奋斗 自律 完美主义">
 <meta name="twitter:card" content="summary_large_image">
@@ -284,7 +284,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          2.5k 字
+          2.6k 字
         
       </span>
     
@@ -295,7 +295,7 @@
         
         
         
-          14 分钟
+          15 分钟
         
       </span>
     
@@ -345,7 +345,7 @@
               <p id="updated-time" class="note note-info" style="display: none">
                 
                   
-                    最后更新于: 2026-10-17T14:45:02+08:00
+                    最后更新于: 2026-12-15T10:05:49+08:00
                   
                   
 
@@ -398,6 +398,11 @@
 </ul>
 </li>
 <li>重置密码短语: <code>ssh-keygen -p -f ~/.ssh/id_rsa[id_ed25519]</code> (<code>id_rsa[id_ed25519]</code> 根据具体情况替换)</li>
+<li>将公钥上传到服务器 (<em>~&#x2F;.ssh&#x2F;authorized_keys</em>): <ul>
+<li><code>ssh-copy-id -i ~/.ssh/id_rsa.pub user@remote_host</code> (检测是否存在, 若不存在则追加)</li>
+<li>没有 <code>ssh-copy-id</code>: <code>ssh user@remote_host &quot;mkdir -p ~/.ssh &amp;&amp; chmod 700 ~/.ssh &amp;&amp; cat &gt;&gt; ~/.ssh/authorized_keys &amp;&amp; chmod 600 ~/.ssh/authorized_keys&quot; &lt; ~/.ssh/id_rsa.pub</code></li>
+</ul>
+</li>
 </ul>
 <h2 id="终端登陆"><a href="#终端登陆" class="headerlink" title="终端登陆"></a>终端登陆</h2><h3 id="参数"><a href="#参数" class="headerlink" title="参数"></a>参数</h3><ul>
 <li><strong>一般书写顺序</strong><ol>

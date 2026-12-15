@@ -25,7 +25,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://zonglin-tian.github.io/img/index/ubuntu_sys.png">
 <meta property="article:published_time" content="2024-05-06T12:58:10.000Z">
-<meta property="article:modified_time" content="2026-11-13T02:51:36.280Z">
+<meta property="article:modified_time" content="2026-12-15T02:17:49.745Z">
 <meta property="article:author" content="Temm">
 <meta property="article:tag" content="Writing...">
 <meta name="twitter:card" content="summary_large_image">
@@ -284,7 +284,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          4.2k 字
+          4.4k 字
         
       </span>
     
@@ -295,7 +295,7 @@
         
         
         
-          24 分钟
+          25 分钟
         
       </span>
     
@@ -469,7 +469,7 @@
               <p id="updated-time" class="note note-info" style="display: none">
                 
                   
-                    最后更新于: 2026-11-13T10:51:36+08:00
+                    最后更新于: 2026-12-15T10:17:49+08:00
                   
                   
 
@@ -523,6 +523,12 @@
 </ul>
 </li>
 <li>用 zsh 替换当前 shell: <code>exec zsh [-l]</code> (<code>-l</code> 表示模拟登陆 shell 行为)</li>
+<li>查询和设置 bash 自己的 shell 选项 (shell options): <code>shopt</code><ul>
+<li>列出所有选项状态: <code>shopt [-s/-u/-p]</code> (已启用&#x2F;已禁用&#x2F;可重用形式)</li>
+<li>查询选项状态: <code>shopt option</code> (<em>histappend</em>)</li>
+<li>启动&#x2F;禁用: <code>shopt -s/-u option</code></li>
+</ul>
+</li>
 </ul>
 <h2 id="历史命令"><a href="#历史命令" class="headerlink" title="历史命令"></a>历史命令</h2><ul>
 <li>查看历史命令: <code>history</code> (可用 <code>grep</code> 过滤)</li>
@@ -542,6 +548,15 @@
 <li>替换上一条命令的字符: <code>^old^new</code></li>
 <li>编辑上一条命令 (保存后执行): <code>fc</code> (fix command)</li>
 <li><strong>列出最近 16 条历史命令: <code>fc -l</code></strong></li>
+<li>清除<strong>当前</strong> shell 会话<em>内存</em>中的历史命令队列: <code>history -c &amp;&amp; exit</code> (不记录当前 shell 中输入的命令到历史命令文件)</li>
+<li>将当前内存历史追加&#x2F;整体覆盖历史文件: <code>history -a/-w</code></li>
+<li>相关环境变量: <ul>
+<li>历史文件: <code>HISTFILE</code></li>
+<li>历史文件中最多只留多少行: <code>HISTFILESIZE</code></li>
+<li><strong>内存</strong>中最多保存多少条历史: <code>HISTSIZE</code></li>
+<li>退出时是追加还是覆盖历史文件: <code>shopt histappend</code></li>
+</ul>
+</li>
 </ul>
 <h2 id="路径与简介"><a href="#路径与简介" class="headerlink" title="路径与简介"></a>路径与简介</h2><ul>
 <li><code>which [-a]</code>: 可<strong>执行文件</strong>的绝对路径, 信赖于 <code>$PATH</code></li>
@@ -561,7 +576,7 @@
 <li><code>info cmd</code>: 比 <code>man</code> 更详细的结构化文档</li>
 <li><code>help cmd</code>: <strong>bash</strong> 内置帮助命令</li>
 </ul>
-<h2 id="find-命令"><a href="#find-命令" class="headerlink" title="find 命令"></a>find 命令</h2><h3 id="基础"><a href="#基础" class="headerlink" title="基础"></a>基础</h3><p>命令格式: <code>find [path] [options] [operations]</code> </p>
+<h2 id="find-命令"><a href="#find-命令" class="headerlink" title="find 命令"></a>find 命令</h2><h3 id="基础"><a href="#基础" class="headerlink" title="基础"></a>基础</h3><p>命令格式: <code>find [path] [options] [operations]</code> (<em>path</em> 必须紧接 <em>find</em>)</p>
 <ul>
 <li><strong>options</strong><ul>
 <li>按文件名查找: <code>-name &quot;str&quot;</code> (支持通配符)</li>
