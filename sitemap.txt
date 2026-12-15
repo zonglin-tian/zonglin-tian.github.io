@@ -1,4 +1,3 @@
-https://zonglin-tian.github.io/docs/index.html
 https://zonglin-tian.github.io/usys/
 https://zonglin-tian.github.io/ssh/
 https://zonglin-tian.github.io/uuser/
@@ -96,8 +95,8 @@ https://zonglin-tian.github.io/live2d/live2d_api/model/ShizukuTalk/shizuku-48/ex
 https://zonglin-tian.github.io/live2d/live2d_api/model/ShizukuTalk/shizuku-48/expressions/f01.exp.json
 https://zonglin-tian.github.io/live2d/waifu-tips.json
 https://zonglin-tian.github.io/live2d/package.json
-https://zonglin-tian.github.io/live2d/demo/demo.html
 https://zonglin-tian.github.io/live2d/demo/login.html
+https://zonglin-tian.github.io/live2d/demo/demo.html
 https://zonglin-tian.github.io/live2d/README.html
 https://zonglin-tian.github.io/
 https://zonglin-tian.github.io/tags/Keyboard/
