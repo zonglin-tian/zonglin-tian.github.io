@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://zonglin-tian.github.io/doc/index.html</loc>
+    
+    <lastmod>2026-12-15</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://zonglin-tian.github.io/usys/</loc>
     
     <lastmod>2026-12-15</lastmod>
@@ -911,14 +920,14 @@
 
   
   <url>
-    <loc>https://zonglin-tian.github.io/tags/Grocery/</loc>
+    <loc>https://zonglin-tian.github.io/tags/Keyboard/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://zonglin-tian.github.io/tags/Keyboard/</loc>
+    <loc>https://zonglin-tian.github.io/tags/Grocery/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -933,13 +942,6 @@
   
   <url>
     <loc>https://zonglin-tian.github.io/tags/WebDesign/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://zonglin-tian.github.io/tags/Python/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -967,6 +969,13 @@
   </url>
   
   <url>
+    <loc>https://zonglin-tian.github.io/tags/Python/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://zonglin-tian.github.io/tags/Vim/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
@@ -976,14 +985,14 @@
 
   
   <url>
-    <loc>https://zonglin-tian.github.io/categories/Life/</loc>
+    <loc>https://zonglin-tian.github.io/categories/Software/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://zonglin-tian.github.io/categories/Software/</loc>
+    <loc>https://zonglin-tian.github.io/categories/Life/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
